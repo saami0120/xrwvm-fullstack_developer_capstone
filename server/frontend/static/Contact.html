@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Best Cars Dealership</title>
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4 text-info" href="/">Best Cars</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/about/">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/contact/">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <section class="about-hero text-center p-4 p-md-5 mb-5 rounded-4">
+      <h1 class="display-5 fw-bold mb-3">Contact Best Cars</h1>
+      <p class="lead mx-auto mb-0" style="max-width: 740px;">
+        Questions about inventory, trade-in appraisals, financing options, or test drives? Reach
+        our showroom and service desk directly.
+      </p>
+    </section>
+
+    <div class="row g-4">
+      <div class="col-12 col-lg-5">
+        <div class="card team-card h-100 border-0 shadow-sm p-4">
+          <div class="title rounded-pill mb-3">Showroom &amp; Desk</div>
+          <p class="mb-2"><strong>Address:</strong> 420 Peachtree Auto Park, Suite 100, Atlanta, GA 30308</p>
+          <p class="mb-2"><strong>Sales Desk:</strong> (404) 555-0194</p>
+          <p class="mb-2"><strong>Service &amp; Parts:</strong> (404) 555-0148</p>
+          <p class="mb-3"><strong>Email:</strong> <a class="team-email" href="mailto:concierge@bestcars.example.com">concierge@bestcars.example.com</a></p>
+          <hr>
+          <p class="mb-1"><strong>Mon–Fri:</strong> 8:30 AM – 7:00 PM</p>
+          <p class="mb-1"><strong>Saturday:</strong> 9:00 AM – 6:00 PM</p>
+          <p class="mb-0 text-muted"><strong>Sunday:</strong> By appointment</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-7">
+        <div class="card team-card h-100 border-0 shadow-sm p-4">
+          <h2 class="h4 fw-bold mb-3">Send Us a Message</h2>
+          <form action="/contact/" method="post" onsubmit="event.preventDefault(); document.getElementById('contact-confirmation').classList.remove('d-none'); this.reset();">
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="fullName" name="full_name" placeholder="Hannah Patel" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="emailAddress" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="emailAddress" name="email" placeholder="hannah@example.com" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="phoneNumber" class="form-label">Phone (optional)</label>
+                <input type="tel" class="form-control" id="phoneNumber" name="phone" placeholder="(404) 555-0122">
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="topic" class="form-label">Department</label>
+                <select class="form-select" id="topic" name="topic">
+                  <option value="sales" selected>Vehicle Sales &amp; Imports</option>
+                  <option value="trade-in">Trade-In Valuation</option>
+                  <option value="financing">Financing &amp; Leasing</option>
+                  <option value="service">Service &amp; Warranty</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="4" placeholder="Share the model, trim, or question you have in mind..." required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-dark px-4">Send Inquiry</button>
+              </div>
+            </div>
+          </form>
+          <div id="contact-confirmation" class="alert alert-success mt-3 mb-0 d-none" role="alert">
+            Inquiry recorded for preview. Wire this form to a Django view if you need server-side persistence.
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
