@@ -1,1 +1,1 @@
-# fullstack_developer_capstone - Saami
+# fullstack_developer_capstone
